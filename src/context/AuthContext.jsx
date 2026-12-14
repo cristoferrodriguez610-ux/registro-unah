@@ -23,7 +23,7 @@ const USERS = {
     campus: 'CIUDAD UNIVERSITARIA',
     email: 'alicia.perez@unah.hn',
     photo: '/luz.jpg',
-    globalIndex: 85,
+    globalIndex: 72,
     periodIndex: 82,
     admissionIndex: 1050
   }
