@@ -75,7 +75,7 @@ export const FORMA03_BY_STUDENT = {
       },
       {
         code: 'CIV408',
-        name: 'Organización y Métodos',
+        name: 'ORGANIZACION Y METODOS',
         section: '1000',
         hi: '1000',
         hf: '1100',
