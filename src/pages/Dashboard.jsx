@@ -70,7 +70,7 @@ export default function Dashboard() {
     <div className="section-title"><span className="dot"></span>Académico</div>
     <div className="cards">
       <Link to="/history" style={{textDecoration:'none', color:'inherit'}}><div className="service" ><div className="icon green">▣</div><h3>Historial académico</h3><p>Consulta tu historial completo</p></div></Link>
-      <div className="service" ><div className="icon cyan">▥</div><h3>Ver calificaciones del período</h3><p>Notas del período actual</p></div>
+      <Link to="/grades" style={{textDecoration:'none', color:'inherit'}}><div className="service" ><div className="icon cyan">▥</div><h3>Ver calificaciones del período</h3><p>Notas del período actual</p></div></Link>
       <div className="service"><div className="icon purple">□</div><h3>Ver planificación académica</h3><p>Revisa las secciones creadas para el proceso de matrícula</p></div>
       <div className="service"><div className="icon black">▤</div><h3>Evaluación Docente</h3><p>Evalúa a tus docentes del período</p></div>
     </div>
