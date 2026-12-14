@@ -4,8 +4,8 @@ export const PERIOD_GRADES_BY_STUDENT = {
     year: '2026',
     period: '3',
     grades: [
-      { code: 'II411', name: 'ORGANIZACION Y METODOS', uv: '4.00', section: '0701', year: '2026', period: '3', grade: '72', obs: 'APR' },
-      { code: 'FF201', name: 'LOGICA MATEMATICA', uv: '3.00', section: '1100', year: '2026', period: '3', grade: '75', obs: 'APR' },
+      { code: 'II411', name: 'ORGANIZACION Y METODOS', uv: '4.00', section: '0701', year: '2026', period: '3', grade: '82', obs: 'APR' },
+      { code: 'FF201', name: 'LOGICA MATEMATICA', uv: '3.00', section: '1100', year: '2026', period: '3', grade: '85', obs: 'APR' },
       { code: 'IE221', name: 'CIRCUITOS ELECTRICOS', uv: '5.00', section: '1400', year: '2026', period: '3', grade: '65', obs: 'APR' }
     ]
   },
